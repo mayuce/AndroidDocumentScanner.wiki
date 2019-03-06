@@ -2,7 +2,7 @@
 
 This library helps you to scan any document like CamScanner.
 
-image::documentscannerMockup.png[]
+image::https://github.com/mayuce/AndroidDocumentScanner/blob/master/documentscannerMockup.png[]
 
 ## Requirements
 
